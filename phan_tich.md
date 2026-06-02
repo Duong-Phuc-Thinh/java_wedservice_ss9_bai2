@@ -1,0 +1,3 @@
+- INFO dung cho truong hop xu ly thanh cong hoac thong tin nghiep vu binh thuong.
+- WARN dung cho loi nghiep vu do du lieu dau vao hoac trang thai hop le cua he thong, vi du ma het han hoac nhap sai.
+- ERROR dung cho loi he thong that su nhu database, logic bi vo, hoac ngoai le can canh bao cho dev/sop.
